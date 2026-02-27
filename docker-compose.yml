@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    ports:
+      - "5100:5100"
+    volumes:
+      - .:/app
+    command: npm run dev
